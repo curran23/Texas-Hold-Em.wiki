@@ -4,10 +4,10 @@ As of today, I have completed the coding and testing of the following methods
 * Three of a Kind
 * Four of a Kind
 * Two Pair
+* Flush
 
 The next methods to be completed include 
 * Full house
-* Flush
 * Straight
 * Straight Flush (Royal Flush included)
 * Hi-Card
